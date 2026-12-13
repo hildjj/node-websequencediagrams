@@ -2,8 +2,8 @@
 
 const {Buffer} = require('node:buffer');
 const {test} = require('node:test');
-const assert = require('node:assert');
-const nock = require('nock');
+const assert = require('node:assert/strict');
+const nock = require('nock').default;
 const path = require('node:path');
 const wsd = require('../lib/wsd');
 

@@ -1,7 +1,7 @@
 'use strict';
 
 const {test} = require('node:test');
-const assert = require('node:assert');
+const assert = require('node:assert/strict');
 const FileStream = require('../lib/fileStream');
 const fs = require('node:fs/promises');
 const path = require('node:path');

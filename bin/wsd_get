@@ -2,13 +2,14 @@
 'use strict'
 
 const yargs = require('yargs')
+const {hideBin} = require('yargs/helpers')
 const wsd = require('../lib/wsd')
 const FileStream = require('../lib/fileStream')
 const fs = require('fs')
 const util = require('util')
 const writeFile = util.promisify(fs.writeFile)
 
-const {argv} = yargs
+const argv = yargs()
   .usage('$0 [files...]', 'Generate a diagram with websequencediagrams.com')
   .env('WSD')
   .options({
@@ -52,6 +53,7 @@ prefixing the uppercase option name with "WSD_".  For example:
 `)
   .alias('h', 'help')
   .help()
+  .parse(hideBin(process.argv))
 
 if (argv.verbose) {
   console.error('Parsed arguments:', argv)
