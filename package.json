@@ -35,25 +35,27 @@
     "lint": "eslint .",
     "coverage": "c8 npm test",
     "nock": "rm -f test/fixtures/wsd.test.js.json && NOCK_BACK_MODE=record npx ava --serial test/wsd.test.js",
-    "build": "npm run lint && npm run coverage"
-  },
-  "devDependencies": {
-    "@cto.af/eslint-config": "^6.2.5",
-    "@eslint/markdown": "^7.5.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
-    "@types/node": "^25.5.0",
-    "eslint": "^9.39.2",
-    "eslint-plugin-jsdoc": "^62.8.0",
-    "nock": "^14.0.11",
-    "superc8": "~12.3.1",
-    "tmp-promise": "^3.0.3",
-    "typescript": "^5.9.3"
+    "ts": "tsc",
+    "build": "npm run ts && npm run lint && npm run coverage"
   },
   "dependencies": {
-    "yargs": "^18.0.0"
+    "yargs": "^18.2.0"
   },
-  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "@cto.af/eslint-config": "^7.0.6",
+    "@cto.af/ncurc": "~0.0.3",
+    "@eslint/markdown": "^9.0.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^65.7.3",
+    "nock": "^15.0.7",
+    "superc8": "~12.7.0",
+    "tmp-promise": "^3.0.3",
+    "typescript": "^7.0.2"
+  },
+  "packageManager": "pnpm@12.27.0",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }

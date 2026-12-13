@@ -1,6 +1,6 @@
-node_modules
+.pnpm-store/
+.vscode/
 *.png
 coverage/
-.nyc_output/
-.vscode/
-.pnpm-store/
+lib/*.d.ts
+node_modules
